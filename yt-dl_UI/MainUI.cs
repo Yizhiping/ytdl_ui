@@ -335,5 +335,20 @@ namespace yt_dl_UI
             if (paths.Length >= 4) txtPlayUrl.Text = paths[3];
 
         }
+
+        private void linkLabel11_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Process.Start(new ProcessStartInfo("https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe") { UseShellExecute = true });
+        }
+
+        private void linkLabel12_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Process.Start(new ProcessStartInfo("https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-essentials.7z") { UseShellExecute = true });
+        }
+
+        private void linkLabel13_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Process.Start(new ProcessStartInfo("https://github.com/Yizhiping/ytdl_ui/releases/download/latest/yt-dl_UI.exe") { UseShellExecute = true });
+        }
     }
 }

@@ -69,6 +69,9 @@
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.linkLabel10 = new System.Windows.Forms.LinkLabel();
+            this.linkLabel11 = new System.Windows.Forms.LinkLabel();
+            this.linkLabel12 = new System.Windows.Forms.LinkLabel();
+            this.linkLabel13 = new System.Windows.Forms.LinkLabel();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
@@ -136,7 +139,7 @@
             this.txtOutputFileName.ImeMode = System.Windows.Forms.ImeMode.NoControl;
             this.txtOutputFileName.Location = new System.Drawing.Point(104, 144);
             this.txtOutputFileName.Name = "txtOutputFileName";
-            this.txtOutputFileName.Size = new System.Drawing.Size(322, 23);
+            this.txtOutputFileName.Size = new System.Drawing.Size(437, 23);
             this.txtOutputFileName.TabIndex = 6;
             // 
             // cbSaveAs
@@ -526,11 +529,50 @@
             this.linkLabel10.Text = "X";
             this.linkLabel10.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel10_LinkClicked);
             // 
+            // linkLabel11
+            // 
+            this.linkLabel11.AutoSize = true;
+            this.linkLabel11.Location = new System.Drawing.Point(543, 235);
+            this.linkLabel11.Name = "linkLabel11";
+            this.linkLabel11.Size = new System.Drawing.Size(62, 17);
+            this.linkLabel11.TabIndex = 24;
+            this.linkLabel11.TabStop = true;
+            this.linkLabel11.Text = "下载 yt-dl";
+            this.linkLabel11.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.linkLabel11.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel11_LinkClicked);
+            // 
+            // linkLabel12
+            // 
+            this.linkLabel12.AutoSize = true;
+            this.linkLabel12.Location = new System.Drawing.Point(527, 260);
+            this.linkLabel12.Name = "linkLabel12";
+            this.linkLabel12.Size = new System.Drawing.Size(78, 17);
+            this.linkLabel12.TabIndex = 24;
+            this.linkLabel12.TabStop = true;
+            this.linkLabel12.Text = "下载 ffmpeg";
+            this.linkLabel12.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.linkLabel12.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel12_LinkClicked);
+            // 
+            // linkLabel13
+            // 
+            this.linkLabel13.AutoSize = true;
+            this.linkLabel13.Location = new System.Drawing.Point(537, 285);
+            this.linkLabel13.Name = "linkLabel13";
+            this.linkLabel13.Size = new System.Drawing.Size(68, 17);
+            this.linkLabel13.TabIndex = 24;
+            this.linkLabel13.TabStop = true;
+            this.linkLabel13.Text = "下载本工具";
+            this.linkLabel13.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.linkLabel13.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel13_LinkClicked);
+            // 
             // MainUI
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.ClientSize = new System.Drawing.Size(1195, 439);
+            this.Controls.Add(this.linkLabel13);
+            this.Controls.Add(this.linkLabel12);
+            this.Controls.Add(this.linkLabel11);
             this.Controls.Add(this.tabControl1);
             this.Controls.Add(this.textBox2);
             this.Controls.Add(this.checkBox6);
@@ -624,6 +666,9 @@
         private System.Windows.Forms.TabPage tabPage1;
         private System.Windows.Forms.TabPage tabPage2;
         private System.Windows.Forms.LinkLabel linkLabel10;
+        private System.Windows.Forms.LinkLabel linkLabel11;
+        private System.Windows.Forms.LinkLabel linkLabel12;
+        private System.Windows.Forms.LinkLabel linkLabel13;
     }
 }
 
